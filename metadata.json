@@ -1,0 +1,6 @@
+{
+  "name": "Sales & Revenue Analysis Dashboard",
+  "description": "Interactive analytics dashboard for importing Excel, CSV, and database sales data, tracking KPIs, visualizing revenue trends, and slicing performance insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
